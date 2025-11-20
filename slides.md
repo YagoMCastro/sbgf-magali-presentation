@@ -402,7 +402,7 @@ data_tga_stretched = xr.DataArray(stretched, coords=data_up.coords)
 # Detect anomalies
 bounding_boxes = magali.detect_anomalies(
     data_tga_stretched,
-    size_range=[20, 150], # μm
+    size_range=[20, 150],
     detection_threshold=0.02,
     border_exclusion=2,
 )
